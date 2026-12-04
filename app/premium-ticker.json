@@ -1,14 +1,14 @@
 {
  "version": 2,
- "updated_at": 1796303191598,
+ "updated_at": 1796374954407,
  "source": "play_sales",
  "lifetime_count": 0,
  "premium_count": 0,
  "paying_supporters": 17,
  "community": {
-  "accounts": 2918,
-  "downloads": 13104,
-  "countries": 97
+  "accounts": 2947,
+  "downloads": 13233,
+  "countries": 99
  },
  "joined_30d": 0,
  "items": [
@@ -23,12 +23,6 @@
    "kind": "renewed",
    "country": "MX",
    "since": 1794355200000
-  },
-  {
-   "plan": "monthly",
-   "kind": "renewed",
-   "country": "AR",
-   "since": 1793750400000
   }
  ],
  "country_names": {
@@ -55,18 +49,6 @@
    "pt": "México",
    "ru": "Мексика",
    "zh": "墨西哥"
-  },
-  "AR": {
-   "en": "Argentina",
-   "ar": "الأرجنتين",
-   "de": "Argentinien",
-   "es": "Argentina",
-   "fr": "Argentine",
-   "hi": "अर्जेंटीना",
-   "ja": "アルゼンチン",
-   "pt": "Argentina",
-   "ru": "Аргентина",
-   "zh": "阿根廷"
   }
  }
 }
