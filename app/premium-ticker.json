@@ -1,54 +1,16 @@
 {
  "version": 2,
- "updated_at": 1796907569429,
+ "updated_at": 1797152626130,
  "source": "play_sales",
  "lifetime_count": 0,
  "premium_count": 0,
- "paying_supporters": 12,
+ "paying_supporters": 11,
  "community": {
   "accounts": 3035,
   "downloads": 13729,
   "countries": 103
  },
  "joined_30d": 0,
- "items": [
-  {
-   "plan": "monthly",
-   "kind": "renewed",
-   "country": "US",
-   "since": 1794528000000
-  },
-  {
-   "plan": "yearly",
-   "kind": "renewed",
-   "country": "MX",
-   "since": 1794355200000
-  }
- ],
- "country_names": {
-  "US": {
-   "en": "United States",
-   "ar": "الولايات المتحدة",
-   "de": "Vereinigte Staaten",
-   "es": "Estados Unidos",
-   "fr": "États-Unis",
-   "hi": "संयुक्त राज्य",
-   "ja": "アメリカ合衆国",
-   "pt": "Estados Unidos",
-   "ru": "Соединенные Штаты",
-   "zh": "美国"
-  },
-  "MX": {
-   "en": "Mexico",
-   "ar": "المكسيك",
-   "de": "Mexiko",
-   "es": "México",
-   "fr": "Mexique",
-   "hi": "मैक्सिको",
-   "ja": "メキシコ",
-   "pt": "México",
-   "ru": "Мексика",
-   "zh": "墨西哥"
-  }
- }
+ "items": [],
+ "country_names": {}
 }
